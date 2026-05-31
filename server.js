@@ -15,7 +15,7 @@ async function startServer() {
       host: "webapp-db-instance.ct5xo0ovwdss.ap-southeast-2.rds.amazonaws.com",
       user: secrets.username,
       password: secrets.password,
-      database: "webapp",
+      database: "devops_db",
       port: 3306,
     });
 

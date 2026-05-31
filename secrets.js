@@ -9,7 +9,7 @@ const client = new SecretsManagerClient({
 
 async function getSecrets() {
   const command = new GetSecretValueCommand({
-    SecretId: "rds!db-b3177dda-59b0-4d5d-ac22-57073d9bcdd4",
+    SecretId: "rds!db-dc64e749-b04a-4001-ae1d-c34b11a194b1",
   });
 
   const response = await client.send(command);
